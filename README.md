@@ -28,7 +28,8 @@
                 "mureka-mcp"
             ],
             "env": {
-                "MUREKA_API_KEY": "<insert-your-api-key-here>",
+                "MUREKA_API_KEY": "<
+op_mn**********MtjptDK16>",
                 "MUREKA_API_URL": "https://api.mureka.ai",
                 "TIME_OUT_SECONDS":"300"
             }
