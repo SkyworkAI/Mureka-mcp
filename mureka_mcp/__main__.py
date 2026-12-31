@@ -1,3 +1,4 @@
-from mureka_mcp import main
+from . import main
 
-main()
+if __name__ == "__main__":
+    main()
